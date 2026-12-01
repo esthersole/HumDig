@@ -171,7 +171,7 @@ TIE = "tie"
 WIN = "you win!"
 LOSE = "you lose!"
 
-def compare moves(you, computer):
+def compare_moves(you, computer):
   if you == computer:
     return TIE
   elif you == SCISSORS and computer == PAPER:
