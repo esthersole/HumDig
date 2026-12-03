@@ -32,6 +32,8 @@ Qui hi ha a l'altra banda? El *shell*, l'intèrpret de les ordres que el sistema
 - MacOS: `Spotlight` > `Terminal`
 - Linux: `Ctrl` + `alt` + `T`
 
+Recurs: [Command Line Crash Course](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line)
+
 ----
 
 ### El terminal (2)
