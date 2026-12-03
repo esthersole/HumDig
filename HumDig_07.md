@@ -251,5 +251,5 @@ Més lent; útil a llarg termini si teniu espai al disc:
 
 (En cas d'haver instal·lat Anaconda):
 - visiteu https://github.com/esthersole/HumDig-binders
-- descarregueu els fitxers amb extensió `.ipyn`
+- descarregueu els fitxers amb extensió `.ipynb`
 - carregueu-los al vostre JupyterLab
